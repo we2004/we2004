@@ -17,4 +17,4 @@ I'm currently exploring creative frontend development, interactive design and an
   <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/wesal-ismail-410372330/) · [Portfolio](https://wesal-portfolio.vercel.app/) · [X](https://x.com/w9esal)
+[LinkedIn](https://www.linkedin.com/in/wesal-ismail-410372330/) · [Portfolio](https://the-wesal.vercel.app) · [X](https://x.com/w9esal)
